@@ -5,7 +5,7 @@
 ```txt
 Total Time: 0 hrs 0 mins
 
-No activity tracked
+Unknown   0 hrs 0 mins          ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   00.00 %
 ```
 
 <!--END_SECTION:waka-->
